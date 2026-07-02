@@ -1,0 +1,6 @@
+{
+  "name": "War Era Daily Report Generator",
+  "description": "A full-stack application to enter, manage, analyze, and generate professional Word document (.docx) daily reports for the game War Era, with built-in Gemini AI performance analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
